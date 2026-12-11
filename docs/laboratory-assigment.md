@@ -24,8 +24,8 @@ Crear el archivo `.env` con tu clave del curso:
 ```env
 OPENAI_API_KEY=<tu clave del curso>
 OPENAI_BASE_URL=https://ai.commitacademy.io/v1
-MODELO=fast
-MODELO_EMBEDDING=embed
+MODEL=fast
+MODEL_EMBEDDING=embed
 ```
 
 ### 2. El corpus
