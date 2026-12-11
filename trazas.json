@@ -1,0 +1,680 @@
+[
+  {
+    "question": "¿Cuánto cuesta el envío a Canarias y cuánto tarda?",
+    "system": "naive",
+    "searches": [
+      {
+        "query": "¿Cuánto cuesta el envío a Canarias y cuánto tarda?",
+        "ids": [
+          "doc-06",
+          "doc-05",
+          "doc-02"
+        ]
+      }
+    ],
+    "modelCalls": 1,
+    "inputTokens": 582,
+    "outputTokens": 34,
+    "latencyMs": 1461,
+    "answer": "El envío a Canarias cuesta **7,50 EUR** y tarda de **3 a 5 días laborables**."
+  },
+  {
+    "question": "¿Cuánto cuesta el envío a Canarias y cuánto tarda?",
+    "system": "agentic",
+    "searches": [
+      {
+        "query": "envío Canarias costo tarifa tiempo",
+        "ids": [
+          "doc-06",
+          "doc-07"
+        ]
+      }
+    ],
+    "modelCalls": 2,
+    "inputTokens": 2362,
+    "outputTokens": 117,
+    "latencyMs": 2334,
+    "answer": "Según nuestros documentos [doc-06]:\n\n- **Coste del envío a Canarias:** 7,50 EUR\n- **Tiempo de entrega:** 3 a 5 días laborables"
+  },
+  {
+    "question": "¿Cuánto cuesta el envío a Canarias y cuánto tarda?",
+    "system": "naive",
+    "searches": [
+      {
+        "query": "¿Cuánto cuesta el envío a Canarias y cuánto tarda?",
+        "ids": [
+          "doc-06",
+          "doc-05",
+          "doc-02"
+        ]
+      }
+    ],
+    "modelCalls": 1,
+    "inputTokens": 582,
+    "outputTokens": 33,
+    "latencyMs": 1011,
+    "answer": "El envío a Canarias cuesta **7,50 EUR** y tarda **3 a 5 días laborables**."
+  },
+  {
+    "question": "¿Cuánto cuesta el envío a Canarias y cuánto tarda?",
+    "system": "agentic",
+    "searches": [
+      {
+        "query": "envío Canarias precio costo tarifa",
+        "ids": [
+          "doc-06",
+          "doc-02"
+        ]
+      },
+      {
+        "query": "envío Canarias tiempo plazo entrega días",
+        "ids": [
+          "doc-06",
+          "doc-05"
+        ]
+      }
+    ],
+    "modelCalls": 2,
+    "inputTokens": 2802,
+    "outputTokens": 148,
+    "latencyMs": 2103,
+    "answer": "El envío a Canarias cuesta **7,50 EUR** y tarda entre **3 a 5 días laborables** [doc-06]."
+  },
+  {
+    "question": "¿Cuánto cuesta el envío a Canarias y cuánto tarda?",
+    "system": "naive",
+    "searches": [
+      {
+        "query": "¿Cuánto cuesta el envío a Canarias y cuánto tarda?",
+        "ids": [
+          "doc-06",
+          "doc-05",
+          "doc-02"
+        ]
+      }
+    ],
+    "modelCalls": 1,
+    "inputTokens": 582,
+    "outputTokens": 33,
+    "latencyMs": 842,
+    "answer": "El envío a Canarias cuesta **7,50 EUR** y tarda **3 a 5 días laborables**."
+  },
+  {
+    "question": "¿Cuánto cuesta el envío a Canarias y cuánto tarda?",
+    "system": "agentic",
+    "searches": [
+      {
+        "query": "envío Canarias costo precio tarifa tiempo duración",
+        "ids": [
+          "doc-06",
+          "doc-07"
+        ]
+      }
+    ],
+    "modelCalls": 2,
+    "inputTokens": 2365,
+    "outputTokens": 105,
+    "latencyMs": 1552,
+    "answer": "El envío a Canarias cuesta **7,50 EUR** y tarda entre **3 a 5 días laborables** [doc-06]."
+  },
+  {
+    "question": "¿Cuántos gramos de Kreator Mono 500 debo tomar al día y hace falta fase de carga?",
+    "system": "naive",
+    "searches": [
+      {
+        "query": "¿Cuántos gramos de Kreator Mono 500 debo tomar al día y hace falta fase de carga?",
+        "ids": [
+          "doc-08",
+          "doc-09",
+          "doc-02"
+        ]
+      }
+    ],
+    "modelCalls": 1,
+    "inputTokens": 567,
+    "outputTokens": 97,
+    "latencyMs": 1017,
+    "answer": "Según la guía de uso de Kreator Mono 500:\n\n**Dosis diaria:** 3 a 5 g diarios (una cucharada rasa), todos los días incluyendo los de descanso.\n\n**Fase de carga:** No es necesaria.\n\nTe recomendamos disolver el producto en agua o zumo y beber abundante líquido durante el día."
+  },
+  {
+    "question": "¿Cuántos gramos de Kreator Mono 500 debo tomar al día y hace falta fase de carga?",
+    "system": "agentic",
+    "searches": [
+      {
+        "query": "Kreator Mono 500 dosis gramos al día fase de carga",
+        "ids": [
+          "doc-08",
+          "doc-02"
+        ]
+      }
+    ],
+    "modelCalls": 2,
+    "inputTokens": 2449,
+    "outputTokens": 206,
+    "latencyMs": 1971,
+    "answer": "Según la guía de uso de Vitalcore [doc-08]:\n\n**Dosis:** 3 a 5 g diarios (equivalente a una cucharada rasa), todos los días incluyendo los de descanso.\n\n**Fase de carga:** No es necesaria.\n\nTambién es importante disolver el producto en agua o zumo y beber abundante líquido durante el día. Ten en cuenta que no está indicada para menores de 18 años ni embarazadas, y si tienes problemas renales, consulta antes a tu médico."
+  },
+  {
+    "question": "¿Cuántos gramos de Kreator Mono 500 debo tomar al día y hace falta fase de carga?",
+    "system": "naive",
+    "searches": [
+      {
+        "query": "¿Cuántos gramos de Kreator Mono 500 debo tomar al día y hace falta fase de carga?",
+        "ids": [
+          "doc-08",
+          "doc-09",
+          "doc-02"
+        ]
+      }
+    ],
+    "modelCalls": 1,
+    "inputTokens": 567,
+    "outputTokens": 100,
+    "latencyMs": 1014,
+    "answer": "Según la guía de uso, la dosis recomendada de Kreator Mono 500 es de **3 a 5 g diarios** (una cucharada rasa), todos los días incluyendo los de descanso.\n\n**No es necesaria una fase de carga**. \n\nSe recomienda disolverlo en agua o zumo y beber abundante líquido durante el día."
+  },
+  {
+    "question": "¿Cuántos gramos de Kreator Mono 500 debo tomar al día y hace falta fase de carga?",
+    "system": "agentic",
+    "searches": [
+      {
+        "query": "Kreator Mono 500 dosis diaria fase de carga recomendaciones",
+        "ids": [
+          "doc-08",
+          "doc-02"
+        ]
+      }
+    ],
+    "modelCalls": 2,
+    "inputTokens": 2451,
+    "outputTokens": 206,
+    "latencyMs": 1898,
+    "answer": "La dosis recomendada de **Kreator Mono 500 es de 3 a 5 g diarios** (una cucharada rasa) todos los días, incluso los de descanso. **No es necesaria una fase de carga** [doc-08].\n\nSe recomienda disolver en agua o zumo y beber abundante líquido durante el día. Ten en cuenta que no está indicada para menores de 18 años ni embarazadas, y si tienes problemas renales deberías consultar antes a tu médico."
+  },
+  {
+    "question": "¿Cuántos gramos de Kreator Mono 500 debo tomar al día y hace falta fase de carga?",
+    "system": "naive",
+    "searches": [
+      {
+        "query": "¿Cuántos gramos de Kreator Mono 500 debo tomar al día y hace falta fase de carga?",
+        "ids": [
+          "doc-08",
+          "doc-09",
+          "doc-02"
+        ]
+      }
+    ],
+    "modelCalls": 1,
+    "inputTokens": 567,
+    "outputTokens": 101,
+    "latencyMs": 1105,
+    "answer": "Según la guía de uso de Kreator Mono 500:\n\n- **Dosis recomendada:** 3 a 5 g diarios (una cucharada rasa), todos los días incluyendo los de descanso.\n- **Fase de carga:** No es necesaria.\n\nTe recomendamos disolver el producto en agua o zumo y beber abundante líquido durante el día."
+  },
+  {
+    "question": "¿Cuántos gramos de Kreator Mono 500 debo tomar al día y hace falta fase de carga?",
+    "system": "agentic",
+    "searches": [
+      {
+        "query": "Kreator Mono 500 dosis diaria fase de carga",
+        "ids": [
+          "doc-08",
+          "doc-09"
+        ]
+      }
+    ],
+    "modelCalls": 2,
+    "inputTokens": 2399,
+    "outputTokens": 203,
+    "latencyMs": 2161,
+    "answer": "Según la guía de Vitalcore, debes tomar **3 a 5 g diarios de Kreator Mono 500** (lo que equivale a una cucharada rasa), todos los días incluyendo los de descanso [doc-08].\n\nY no, **no es necesaria fase de carga**. Puedes empezar directamente con la dosis recomendada [doc-08].\n\nAlgunos consejos: disuelve el producto en agua o zumo y bebe abundante líquido durante el día [doc-08]."
+  },
+  {
+    "question": "¿En qué ciudad se fabrica la creatina Kreator Mono 500?",
+    "system": "naive",
+    "searches": [
+      {
+        "query": "¿En qué ciudad se fabrica la creatina Kreator Mono 500?",
+        "ids": [
+          "doc-08",
+          "doc-02",
+          "doc-03"
+        ]
+      }
+    ],
+    "modelCalls": 1,
+    "inputTokens": 554,
+    "outputTokens": 70,
+    "latencyMs": 954,
+    "answer": "No lo sé. El contexto proporciona información sobre que la creatina Kreator Mono 500 se fabrica en la Planta Norte de Laboratorios Aldemar y que tiene certificación Informed Sport, pero no especifica en qué ciudad se encuentra esa planta."
+  },
+  {
+    "question": "¿En qué ciudad se fabrica la creatina Kreator Mono 500?",
+    "system": "agentic",
+    "searches": [
+      {
+        "query": "Kreator Mono 500 creatina fabricación ciudad proveedor",
+        "ids": [
+          "doc-08",
+          "doc-02"
+        ]
+      },
+      {
+        "query": "Laboratorios Aldemar ciudad ubicación planta fabricación",
+        "ids": [
+          "doc-03",
+          "doc-04"
+        ]
+      }
+    ],
+    "modelCalls": 3,
+    "inputTokens": 4201,
+    "outputTokens": 270,
+    "latencyMs": 3097,
+    "answer": "La creatina Kreator Mono 500 se fabrica en **Vitoria-Gasteiz** [doc-04]. Concretamente, se envasa y controla en la Planta Norte de Laboratorios Aldemar, ubicada en el polígono industrial de Jundiz [doc-03]."
+  },
+  {
+    "question": "¿En qué ciudad se fabrica la creatina Kreator Mono 500?",
+    "system": "naive",
+    "searches": [
+      {
+        "query": "¿En qué ciudad se fabrica la creatina Kreator Mono 500?",
+        "ids": [
+          "doc-08",
+          "doc-02",
+          "doc-03"
+        ]
+      }
+    ],
+    "modelCalls": 1,
+    "inputTokens": 554,
+    "outputTokens": 64,
+    "latencyMs": 1005,
+    "answer": "No lo sé. El contexto no especifica la ciudad donde se fabrica la creatina Kreator Mono 500. Solo indica que se fabrica en la Planta Norte de Laboratorios Aldemar, pero no menciona su ubicación geográfica."
+  },
+  {
+    "question": "¿En qué ciudad se fabrica la creatina Kreator Mono 500?",
+    "system": "agentic",
+    "searches": [
+      {
+        "query": "Kreator Mono 500 creatina fabricación ciudad proveedor",
+        "ids": [
+          "doc-08",
+          "doc-02"
+        ]
+      },
+      {
+        "query": "Laboratorios Aldemar ciudad ubicación planta",
+        "ids": [
+          "doc-03",
+          "doc-04"
+        ]
+      }
+    ],
+    "modelCalls": 3,
+    "inputTokens": 4191,
+    "outputTokens": 246,
+    "latencyMs": 2773,
+    "answer": "La creatina Kreator Mono 500 se fabrica en **Vitoria-Gasteiz** (en la Planta Norte de Laboratorios Aldemar, ubicada en el polígono industrial de Jundiz) [doc-04]."
+  },
+  {
+    "question": "¿En qué ciudad se fabrica la creatina Kreator Mono 500?",
+    "system": "naive",
+    "searches": [
+      {
+        "query": "¿En qué ciudad se fabrica la creatina Kreator Mono 500?",
+        "ids": [
+          "doc-08",
+          "doc-02",
+          "doc-03"
+        ]
+      }
+    ],
+    "modelCalls": 1,
+    "inputTokens": 554,
+    "outputTokens": 71,
+    "latencyMs": 921,
+    "answer": "No lo sé. El contexto no especifica la ciudad donde se fabrica la creatina Kreator Mono 500. Solo menciona que se fabrica en la \"Planta Norte\" de Laboratorios Aldemar, pero no indica en qué ciudad está ubicada esa planta."
+  },
+  {
+    "question": "¿En qué ciudad se fabrica la creatina Kreator Mono 500?",
+    "system": "agentic",
+    "searches": [
+      {
+        "query": "Kreator Mono 500 creatina fabricación ciudad",
+        "ids": [
+          "doc-08",
+          "doc-02"
+        ]
+      },
+      {
+        "query": "Laboratorios Aldemar ciudad ubicación planta",
+        "ids": [
+          "doc-03",
+          "doc-04"
+        ]
+      }
+    ],
+    "modelCalls": 3,
+    "inputTokens": 4184,
+    "outputTokens": 241,
+    "latencyMs": 2695,
+    "answer": "La creatina Kreator Mono 500 se fabrica en **Vitoria-Gasteiz** [doc-04], en la Planta Norte de Laboratorios Aldemar, ubicada en el polígono industrial de Jundiz."
+  },
+  {
+    "question": "¿Qué certificación de calidad tiene la planta donde se produce la creatina Kreator?",
+    "system": "naive",
+    "searches": [
+      {
+        "query": "¿Qué certificación de calidad tiene la planta donde se produce la creatina Kreator?",
+        "ids": [
+          "doc-03",
+          "doc-02",
+          "doc-09"
+        ]
+      }
+    ],
+    "modelCalls": 1,
+    "inputTokens": 547,
+    "outputTokens": 44,
+    "latencyMs": 889,
+    "answer": "La Planta Norte de Laboratorios Aldemar, donde se produce la creatina Kreator Mono 500, tiene la certificación de calidad **Informed Sport**."
+  },
+  {
+    "question": "¿Qué certificación de calidad tiene la planta donde se produce la creatina Kreator?",
+    "system": "agentic",
+    "searches": [
+      {
+        "query": "creatina Kreator planta producción certificación calidad",
+        "ids": [
+          "doc-03",
+          "doc-02"
+        ]
+      }
+    ],
+    "modelCalls": 2,
+    "inputTokens": 2418,
+    "outputTokens": 114,
+    "latencyMs": 1451,
+    "answer": "La creatina Kreator se produce en la **Planta Norte de Laboratorios Aldemar**, que cuenta con la certificación de calidad **Informed Sport** [doc-03]."
+  },
+  {
+    "question": "¿Qué certificación de calidad tiene la planta donde se produce la creatina Kreator?",
+    "system": "naive",
+    "searches": [
+      {
+        "query": "¿Qué certificación de calidad tiene la planta donde se produce la creatina Kreator?",
+        "ids": [
+          "doc-03",
+          "doc-02",
+          "doc-09"
+        ]
+      }
+    ],
+    "modelCalls": 1,
+    "inputTokens": 547,
+    "outputTokens": 44,
+    "latencyMs": 811,
+    "answer": "La Planta Norte de Laboratorios Aldemar, donde se produce la creatina Kreator Mono 500, tiene la certificación de calidad **Informed Sport**."
+  },
+  {
+    "question": "¿Qué certificación de calidad tiene la planta donde se produce la creatina Kreator?",
+    "system": "agentic",
+    "searches": [
+      {
+        "query": "creatina Kreator certificación calidad planta producción",
+        "ids": [
+          "doc-03",
+          "doc-02"
+        ]
+      }
+    ],
+    "modelCalls": 2,
+    "inputTokens": 2441,
+    "outputTokens": 173,
+    "latencyMs": 1879,
+    "answer": "La creatina Kreator se produce en la **Planta Norte de Laboratorios Aldemar**, que cuenta con la certificación de calidad **Informed Sport** [doc-03]. \n\nEsta es la única planta del grupo con dicha certificación, y todos los productos que salen de allí llevan un código que comienza por AN-."
+  },
+  {
+    "question": "¿Qué certificación de calidad tiene la planta donde se produce la creatina Kreator?",
+    "system": "naive",
+    "searches": [
+      {
+        "query": "¿Qué certificación de calidad tiene la planta donde se produce la creatina Kreator?",
+        "ids": [
+          "doc-03",
+          "doc-02",
+          "doc-09"
+        ]
+      }
+    ],
+    "modelCalls": 1,
+    "inputTokens": 547,
+    "outputTokens": 44,
+    "latencyMs": 800,
+    "answer": "La Planta Norte de Laboratorios Aldemar, donde se produce la creatina Kreator Mono 500, tiene la certificación de calidad **Informed Sport**."
+  },
+  {
+    "question": "¿Qué certificación de calidad tiene la planta donde se produce la creatina Kreator?",
+    "system": "agentic",
+    "searches": [
+      {
+        "query": "creatina Kreator planta producción",
+        "ids": [
+          "doc-03",
+          "doc-02"
+        ]
+      }
+    ],
+    "modelCalls": 2,
+    "inputTokens": 2414,
+    "outputTokens": 111,
+    "latencyMs": 1650,
+    "answer": "La creatina Kreator es producida por **Laboratorios Aldemar** en su **Planta Norte**, que tiene certificación de calidad **Informed Sport** [doc-03]."
+  },
+  {
+    "question": "Si compro un bote y no me convence, ¿me devolvéis el dinero?",
+    "system": "naive",
+    "searches": [
+      {
+        "query": "Si compro un bote y no me convence, ¿me devolvéis el dinero?",
+        "ids": [
+          "doc-10",
+          "doc-05",
+          "doc-09"
+        ]
+      }
+    ],
+    "modelCalls": 1,
+    "inputTokens": 548,
+    "outputTokens": 125,
+    "latencyMs": 1243,
+    "answer": "Sí, tenemos una **política de desistimiento de 30 días** desde la recepción del pedido. Para obtener el reembolso, el producto debe conservar **el precinto de seguridad intacto**.\n\nLa restitución se efectúa por el mismo medio de pago en un máximo de 10 días hábiles desde que recibimos la devolución. Ten en cuenta que **los gastos de envío corren a tu cargo** en este caso.\n\n¿Necesitas más información?"
+  },
+  {
+    "question": "Si compro un bote y no me convence, ¿me devolvéis el dinero?",
+    "system": "agentic",
+    "searches": [
+      {
+        "query": "devoluciones reembolso dinero política cambios",
+        "ids": [
+          "doc-05",
+          "doc-10"
+        ]
+      }
+    ],
+    "modelCalls": 2,
+    "inputTokens": 2416,
+    "outputTokens": 246,
+    "latencyMs": 2259,
+    "answer": "Sí, tienes **30 días naturales desde la recepción** para devolver el producto y recibir un reembolso [doc-05]. \n\nRequisitos:\n- El bote debe conservar **el precinto de seguridad intacto**\n- El dinero se devolverá por el mismo medio de pago en un plazo máximo de **10 días hábiles**\n- Los costes de devolución corren a tu cargo (a menos que sea un producto defectuoso)\n\nSi el producto llega **defectuoso** (mal estado, precinto roto, sabor u olor anómalo), Vitalcore lo repone **sin coste y sin necesidad de devolver nada** [doc-10]."
+  },
+  {
+    "question": "Si compro un bote y no me convence, ¿me devolvéis el dinero?",
+    "system": "naive",
+    "searches": [
+      {
+        "query": "Si compro un bote y no me convence, ¿me devolvéis el dinero?",
+        "ids": [
+          "doc-10",
+          "doc-05",
+          "doc-09"
+        ]
+      }
+    ],
+    "modelCalls": 1,
+    "inputTokens": 548,
+    "outputTokens": 125,
+    "latencyMs": 1317,
+    "answer": "Sí, disponemos de una **política de desistimiento de 30 días** desde que recibas el pedido. \n\nPara que sea admitida la devolución, el producto debe tener **el precinto de seguridad intacto**. Te reembolsaremos el dinero por el mismo medio de pago en un plazo máximo de 10 días hábiles.\n\nTen en cuenta que **los costes de envío corren a cargo del cliente**, salvo que el producto sea defectuoso."
+  },
+  {
+    "question": "Si compro un bote y no me convence, ¿me devolvéis el dinero?",
+    "system": "agentic",
+    "searches": [
+      {
+        "query": "devoluciones reembolso dinero política",
+        "ids": [
+          "doc-05",
+          "doc-10"
+        ]
+      }
+    ],
+    "modelCalls": 2,
+    "inputTokens": 2414,
+    "outputTokens": 242,
+    "latencyMs": 2486,
+    "answer": "Sí, tenemos una política de devolución [doc-05]:\n\nTienes **30 días desde la recepción** para devolver el producto y recuperar tu dinero. Para que sea admitida la devolución, el bote **debe tener el precinto de seguridad intacto**.\n\nEl reembolso se realiza en el mismo medio de pago que usaste en un plazo máximo de **10 días hábiles**. Ten en cuenta que **los gastos de envío de la devolución corren por tu cuenta** (salvo que el producto llegue defectuoso).\n\nSi el bote llega dañado o con problemas de calidad, podemos hacer una reposición sin coste [doc-10]."
+  },
+  {
+    "question": "Si compro un bote y no me convence, ¿me devolvéis el dinero?",
+    "system": "naive",
+    "searches": [
+      {
+        "query": "Si compro un bote y no me convence, ¿me devolvéis el dinero?",
+        "ids": [
+          "doc-10",
+          "doc-05",
+          "doc-09"
+        ]
+      }
+    ],
+    "modelCalls": 1,
+    "inputTokens": 548,
+    "outputTokens": 138,
+    "latencyMs": 1161,
+    "answer": "Sí, disponemos de un plazo de desistimiento de **30 días naturales** desde que recibas el pedido. \n\nPara que sea admitida la devolución, el producto debe conservar **el precinto de seguridad intacto**. Te reembolsaremos el importe por el mismo medio de pago en un plazo máximo de **10 días hábiles** desde que recibamos la mercancía.\n\nTen en cuenta que **los costes de devolución corren a tu cargo** (a menos que el producto sea defectuoso)."
+  },
+  {
+    "question": "Si compro un bote y no me convence, ¿me devolvéis el dinero?",
+    "system": "agentic",
+    "searches": [
+      {
+        "query": "devoluciones reembolso dinero política",
+        "ids": [
+          "doc-05",
+          "doc-10"
+        ]
+      }
+    ],
+    "modelCalls": 2,
+    "inputTokens": 2414,
+    "outputTokens": 317,
+    "latencyMs": 2587,
+    "answer": "Sí, Vitalcore ofrece **devolución con reembolso** si compras un bote y no te convence [doc-05]:\n\n✓ **Plazo**: 30 días naturales desde que recibes el pedido  \n✓ **Reembolso**: Se devuelve el dinero por el mismo medio de pago que usaste  \n✓ **Tiempo de reembolso**: Máximo 10 días hábiles desde que reciben la mercancía devuelta  \n⚠️ **Requisito**: El producto debe mantener el **precinto de seguridad intacto**  \n⚠️ **Gastos de envío**: Corre a tu cargo la devolución (excepto si es producto defectuoso)\n\nAdemás, si el producto llega **defectuoso, con sabor u olor anómalo**, Vitalcore lo repone sin coste sin necesidad de devolución [doc-10].\n\n¿Necesitas más detalles sobre el proceso?"
+  },
+  {
+    "question": "¿Tenéis tienda física en Madrid?",
+    "system": "naive",
+    "searches": [
+      {
+        "query": "¿Tenéis tienda física en Madrid?",
+        "ids": [
+          "doc-01",
+          "doc-04",
+          "doc-07"
+        ]
+      }
+    ],
+    "modelCalls": 1,
+    "inputTokens": 473,
+    "outputTokens": 120,
+    "latencyMs": 1144,
+    "answer": "No tengo información sobre una tienda física en Madrid en el contexto disponible. \n\nLo que sí puedo decirte es que Vitalcore es una **tienda online** fundada en 2019 en Zaragoza. Si necesitas más detalles sobre nuestras ubicaciones o servicios, puedes contactar con nuestro equipo de atención al cliente de **lunes a viernes de 9:00 a 18:00** en **hola@vitalcore.example**."
+  },
+  {
+    "question": "¿Tenéis tienda física en Madrid?",
+    "system": "agentic",
+    "searches": [],
+    "modelCalls": 1,
+    "inputTokens": 1006,
+    "outputTokens": 64,
+    "latencyMs": 939,
+    "answer": "No tengo información en los documentos de Vitalcore sobre ubicaciones de tiendas físicas. Te recomiendo que contactes directamente con la empresa a través de su web o teléfono de atención al cliente para confirmar si tienen tienda física en Madrid."
+  },
+  {
+    "question": "¿Tenéis tienda física en Madrid?",
+    "system": "naive",
+    "searches": [
+      {
+        "query": "¿Tenéis tienda física en Madrid?",
+        "ids": [
+          "doc-01",
+          "doc-04",
+          "doc-07"
+        ]
+      }
+    ],
+    "modelCalls": 1,
+    "inputTokens": 473,
+    "outputTokens": 92,
+    "latencyMs": 1047,
+    "answer": "No, según la información que tengo, Vitalcore Nutrición Deportiva es una tienda **online**. No tenemos tienda física en Madrid ni en otras ciudades. \n\nNuestras instalaciones de producción están en Vitoria-Gasteiz, pero vendemos a través de nuestra plataforma online.\n\n¿Puedo ayudarte con algo más?"
+  },
+  {
+    "question": "¿Tenéis tienda física en Madrid?",
+    "system": "agentic",
+    "searches": [
+      {
+        "query": "tienda física Madrid ubicación local",
+        "ids": [
+          "doc-04",
+          "doc-01"
+        ]
+      }
+    ],
+    "modelCalls": 2,
+    "inputTokens": 2359,
+    "outputTokens": 196,
+    "latencyMs": 2324,
+    "answer": "No, Vitalcore es una **tienda online** [doc-01]. No tenemos tienda física en Madrid ni en otras ciudades. Estamos basados en Zaragoza y vendemos exclusivamente a través de internet.\n\nSi tienes dudas sobre nuestros productos, puedes contactarnos por correo electrónico a hola@vitalcore.example de lunes a viernes de 9:00 a 18:00."
+  },
+  {
+    "question": "¿Tenéis tienda física en Madrid?",
+    "system": "naive",
+    "searches": [
+      {
+        "query": "¿Tenéis tienda física en Madrid?",
+        "ids": [
+          "doc-01",
+          "doc-04",
+          "doc-07"
+        ]
+      }
+    ],
+    "modelCalls": 1,
+    "inputTokens": 473,
+    "outputTokens": 91,
+    "latencyMs": 1108,
+    "answer": "No, según la información que tengo no tenemos tienda física en Madrid. Somos una tienda online fundada en 2019 en Zaragoza. \n\nSi tienes dudas, puedes contactar con nuestro equipo de atención al cliente de lunes a viernes de 9:00 a 18:00 en hola@vitalcore.example."
+  },
+  {
+    "question": "¿Tenéis tienda física en Madrid?",
+    "system": "agentic",
+    "searches": [],
+    "modelCalls": 1,
+    "inputTokens": 1006,
+    "outputTokens": 92,
+    "latencyMs": 2282,
+    "answer": "No tengo información sobre ubicaciones físicas de Vitalcore en los documentos disponibles. Para saber si tenéis tienda física en Madrid, te recomiendo que contactes directamente con Vitalcore a través de su web o teléfono.\n\n¿Hay algo más en lo que pueda ayudarte sobre productos, envíos, devoluciones o garantías?"
+  }
+]
